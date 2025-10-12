@@ -12,8 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c333ccfdd0cbdbc4ca30cef2dd6e6b9b, type: 3}
   m_Name: YFI_AutoPilot
   m_EditorClassIdentifier: 
-  serializedUdonProgramAsset: {fileID: 11400000, guid: da291e93ba603cb42afe37677fe08c88,
-    type: 2}
+  serializedUdonProgramAsset: {fileID: 11400000, guid: 78dd0e8a2e07b8544aa36b7966981b62, type: 2}
   udonAssembly: 
   assemblyError: 
   sourceCsScript: {fileID: 11500000, guid: e1cfb13e47a9e5f4da5e8bac9441ab13, type: 3}

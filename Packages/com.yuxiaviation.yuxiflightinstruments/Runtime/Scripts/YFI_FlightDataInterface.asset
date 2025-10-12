@@ -12,8 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c333ccfdd0cbdbc4ca30cef2dd6e6b9b, type: 3}
   m_Name: YFI_FlightDataInterface
   m_EditorClassIdentifier: 
-  serializedUdonProgramAsset: {fileID: 11400000, guid: ef91c52387af1f347a2f5ce804470592,
-    type: 2}
+  serializedUdonProgramAsset: {fileID: 11400000, guid: 7ed84bf8f6be953478f3b5af11e2389b, type: 2}
   udonAssembly: 
   assemblyError: 
   sourceCsScript: {fileID: 11500000, guid: 3205cb737a4d4d445a8fa89dec8d71b5, type: 3}

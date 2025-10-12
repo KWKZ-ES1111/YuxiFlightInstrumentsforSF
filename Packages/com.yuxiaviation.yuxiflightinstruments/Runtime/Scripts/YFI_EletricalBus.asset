@@ -12,8 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c333ccfdd0cbdbc4ca30cef2dd6e6b9b, type: 3}
   m_Name: YFI_EletricalBus
   m_EditorClassIdentifier: 
-  serializedUdonProgramAsset: {fileID: 11400000, guid: 857f236f16dec8246b75f3fa38ad401f,
-    type: 2}
+  serializedUdonProgramAsset: {fileID: 11400000, guid: ae773e2b30856244886a094e7040eb14, type: 2}
   udonAssembly: 
   assemblyError: 
   sourceCsScript: {fileID: 11500000, guid: bce38e8d1e5f9c84dbb167ba5ef162ad, type: 3}

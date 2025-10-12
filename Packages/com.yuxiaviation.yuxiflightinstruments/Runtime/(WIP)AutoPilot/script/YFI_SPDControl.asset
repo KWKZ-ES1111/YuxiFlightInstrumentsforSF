@@ -12,8 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c333ccfdd0cbdbc4ca30cef2dd6e6b9b, type: 3}
   m_Name: YFI_SPDControl
   m_EditorClassIdentifier: 
-  serializedUdonProgramAsset: {fileID: 11400000, guid: 4b484c81055358c4989daa82990346e5,
-    type: 2}
+  serializedUdonProgramAsset: {fileID: 11400000, guid: b5e33b6e06f33b445942eb8e245bd44a, type: 2}
   udonAssembly: 
   assemblyError: 
   sourceCsScript: {fileID: 11500000, guid: 78f2c6a9f1e8cf343b4d3211dc8dad9f, type: 3}
